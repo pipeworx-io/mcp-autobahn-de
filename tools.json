@@ -1,0 +1,51 @@
+[
+  {
+    "name": "autobahn_roads",
+    "description": "List the motorway identifiers (A1, A2 ... ) covered by the Autobahn GmbH traffic service. Source: Die Autobahn GmbH des Bundes.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "autobahn_roadworks",
+    "description": "Current and planned roadworks on one German motorway (e.g. A1) with location, direction, start time and details. Source: Die Autobahn GmbH des Bundes.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "road": {
+          "type": "string",
+          "description": "Motorway id, e.g. \"A1\", \"A7\"."
+        },
+        "limit": {
+          "type": "number",
+          "description": "Max items (default 20, max 100)."
+        }
+      },
+      "required": [
+        "road"
+      ]
+    }
+  },
+  {
+    "name": "autobahn_warnings",
+    "description": "Current traffic warnings (jams, hazards, obstacles) on one German motorway with location and details. Source: Die Autobahn GmbH des Bundes.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "road": {
+          "type": "string",
+          "description": "Motorway id, e.g. \"A1\"."
+        },
+        "limit": {
+          "type": "number",
+          "description": "Max items (default 20, max 100)."
+        }
+      },
+      "required": [
+        "road"
+      ]
+    }
+  }
+]

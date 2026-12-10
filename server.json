@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/autobahn-de",
+  "title": "Autobahn De",
+  "description": "Autobahn GmbH des Bundes pack. Roadworks, traffic warnings and closures on German federal…",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/autobahn-de",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-autobahn-de",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/autobahn-de/mcp"
+    }
+  ]
+}
